@@ -1,0 +1,4 @@
+interface:
+  display_name: "RootMarshal"
+  short_description: "Organize files safely and maintain a clear project map"
+  default_prompt: "Use $rootmarshal to audit this project in read-only mode first."
